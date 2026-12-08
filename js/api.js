@@ -14,3 +14,14 @@ async function request(path, options = {}) {
     return res.json();
 }
 
+export const getUserById = async (id) => {
+    return await request(`users/${id}`)
+}
+
+export const getAcountsByUserId = async (id) => {
+    return await request(`accounts?userId=${id}`)
+}
+
+export const getTransactionsByAccount = async (id) => {
+    return await request(`transactions?accountId=${id}`)
+}
