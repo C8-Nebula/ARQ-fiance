@@ -44,9 +44,7 @@ const loadDashboard = async () => {
             .slice(0, 5);
 
         renderAccounts(accounts)
-        console.log("Usuario:", user);
-        console.log("Cuentas:", accounts);
-        console.log("Transacciones:", transactions);
+        renderTransactions(recentTransactions)
 
     } catch (error) {
         console.error(error);
@@ -180,6 +178,106 @@ const renderAccounts = (accounts) => {
                 </div>
 
             </div>
+        `;
+    }).join('');
+};
+
+const renderTransactions = (transactions) => {
+    const tbodyTransactions = document.querySelector('#transactions tbody');
+
+    if (!tbodyTransactions) return;
+
+    const transactionTypes = {
+        deposit: {
+            name: 'Depósito',
+            icon: 'bi-arrow-down-left',
+            color: 'success',
+            sign: '+'
+        },
+        withdrawal: {
+            name: 'Retiro',
+            icon: 'bi-arrow-up-right',
+            color: 'danger',
+            sign: '-'
+        },
+        transfer: {
+            name: 'Transferencia',
+            icon: 'bi-arrow-left-right',
+            color: 'primary',
+            sign: '+'
+        }
+    };
+
+    const formatCurrency = (amount) => {
+        return new Intl.NumberFormat('es-CO', {
+            style: 'currency',
+            currency: 'COP',
+            maximumFractionDigits: 0
+        }).format(amount);
+    };
+
+    const formatDate = (date) => {
+        return new Intl.DateTimeFormat('es-CO', {
+            day: '2-digit',
+            month: 'short',
+            year: 'numeric'
+        }).format(new Date(date));
+    };
+
+    if (!transactions.length) {
+        tbodyTransactions.innerHTML = `
+            <tr>
+                <td colspan="4" class="text-center py-4 text-secondary">
+                    No hay movimientos para mostrar.
+                </td>
+            </tr>
+        `;
+        return;
+    }
+
+    tbodyTransactions.innerHTML = transactions.map(transaction => {
+
+        const type = transactionTypes[transaction.type] || {
+            name: 'Movimiento',
+            icon: 'bi-arrow-left-right',
+            color: 'secondary',
+            sign: ''
+        };
+
+        return `
+            <tr>
+
+                <td class="ps-4">
+                    <div class="d-flex align-items-center gap-3">
+
+                        <div class="rounded-circle p-2 bg-${type.color}-subtle text-${type.color}">
+                            <i class="bi ${type.icon}"></i>
+                        </div>
+
+                        <div>
+                            <p class="fw-semibold mb-0">
+                                ${transaction.description}
+                            </p>
+                        </div>
+
+                    </div>
+                </td>
+
+                <td>
+                    <span class="badge bg-${type.color}-subtle text-${type.color}">
+                        ${type.name}
+                    </span>
+                </td>
+
+                <td>
+                    <small>${formatDate(transaction.date)}</small>
+                </td>
+
+                <td class="text-end pe-4 text-${type.color} fw-semibold">
+                    ${type.sign} ${formatCurrency(transaction.amount)}
+                </td>
+
+            </tr>
         `;
     }).join('');
 };
