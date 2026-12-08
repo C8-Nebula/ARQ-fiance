@@ -37,12 +37,18 @@ export const getDashboardData = async () => {
 
 const loadDashboard = async () => {
     try {
+        const nameHi = document.getElementById('nameHi')
+        const userNav = document.getElementById('userNav')
         const { user, accounts, transactions } = await getDashboardData();
 
         const recentTransactions = [...transactions]
             .sort((a, b) => new Date(b.date) - new Date(a.date))
             .slice(0, 5);
 
+        nameHi.textContent = user.name.split(" ")[0]
+        userNav.textContent = user.name
+
+        renderBalance(accounts)
         renderAccounts(accounts)
         renderTransactions(recentTransactions)
 
@@ -50,6 +56,20 @@ const loadDashboard = async () => {
         console.error(error);
     }
 };
+
+const renderBalance = (accounts) => {
+    const countAccounts = document.getElementById('countAccounts')
+    const balance = document.getElementById('balance')
+
+    const activeAccounts = accounts.filter(account => account.status === "active")
+    countAccounts.textContent = activeAccounts.length
+
+    const totalBalance = activeAccounts.reduce((total, account) => total + account.balance, 0);
+
+    balance.textContent = formatCurrency(totalBalance)
+
+
+}
 
 const renderAccounts = (accounts) => {
     const accountsList = document.getElementById('accounts');
@@ -208,14 +228,6 @@ const renderTransactions = (transactions) => {
         }
     };
 
-    const formatCurrency = (amount) => {
-        return new Intl.NumberFormat('es-CO', {
-            style: 'currency',
-            currency: 'COP',
-            maximumFractionDigits: 0
-        }).format(amount);
-    };
-
     const formatDate = (date) => {
         return new Intl.DateTimeFormat('es-CO', {
             day: '2-digit',
@@ -280,6 +292,14 @@ const renderTransactions = (transactions) => {
             </tr>
         `;
     }).join('');
+};
+
+const formatCurrency = (amount) => {
+    return new Intl.NumberFormat('es-CO', {
+        style: 'currency',
+        currency: 'COP',
+        maximumFractionDigits: 0
+    }).format(amount);
 };
 
 loadDashboard();
