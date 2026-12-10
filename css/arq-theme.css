@@ -1,0 +1,96 @@
+/* arq-theme.css — pensado para Bootstrap 5 */
+:root {
+    /* Paleta */
+    --arq-green: #00432f;
+    --arq-green-hover: #003525;
+    --arq-green-active: #00291d;
+    --arq-green-soft: #e7f0ec;
+
+    --arq-ink: #17231e;
+    --arq-muted: #68756f;
+    --arq-background: #f7f8f5;
+    --arq-surface: #ffffff;
+    --arq-border: #dce4df;
+    --arq-focus: rgba(0, 67, 47, 0.25);
+
+    /* Variables de Bootstrap */
+    --bs-primary: var(--arq-green);
+    --bs-primary-rgb: 0, 67, 47;
+    --bs-secondary: #68756f;
+    --bs-secondary-rgb: 104, 117, 111;
+    --bs-success: #16835f;
+    --bs-success-rgb: 22, 131, 95;
+    --bs-body-color: var(--arq-ink);
+    --bs-body-bg: var(--arq-background);
+    --bs-border-color: var(--arq-border);
+    --bs-link-color: var(--arq-green);
+    --bs-link-hover-color: var(--arq-green-hover);
+    --bs-border-radius: 0.75rem;
+    --bs-border-radius-lg: 1rem;
+    --bs-border-radius-sm: 0.5rem;
+}
+
+body {
+    color: var(--arq-ink);
+    background: var(--arq-background);
+}
+
+.btn-primary {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--arq-green);
+    --bs-btn-border-color: var(--arq-green);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--arq-green-hover);
+    --bs-btn-hover-border-color: var(--arq-green-hover);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--arq-green-active);
+    --bs-btn-active-border-color: var(--arq-green-active);
+    --bs-btn-disabled-bg: var(--arq-green);
+    --bs-btn-disabled-border-color: var(--arq-green);
+    --bs-btn-focus-shadow-rgb: 0, 67, 47;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--arq-green);
+    --bs-btn-border-color: var(--arq-green);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--arq-green);
+    --bs-btn-hover-border-color: var(--arq-green);
+    --bs-btn-active-bg: var(--arq-green-active);
+    --bs-btn-active-border-color: var(--arq-green-active);
+    --bs-btn-focus-shadow-rgb: 0, 67, 47;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    border-color: var(--arq-green);
+    box-shadow: 0 0 0 0.25rem var(--arq-focus);
+}
+
+.form-check-input:checked {
+    background-color: var(--arq-green);
+    border-color: var(--arq-green);
+}
+
+.card {
+    --bs-card-bg: var(--arq-surface);
+    --bs-card-border-color: var(--arq-border);
+    box-shadow: 0 0.25rem 1rem rgba(23, 35, 30, 0.05);
+}
+
+.nav-pills {
+    --bs-nav-pills-link-active-bg: var(--arq-green);
+}
+
+.badge.text-bg-primary {
+    background-color: var(--arq-green) !important;
+}
+
+a {
+    color: var(--arq-green);
+}
+
+a:hover {
+    color: var(--arq-green-hover);
+}

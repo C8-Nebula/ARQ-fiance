@@ -1,0 +1,87 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Laura Gómez",
+            "document": "1000000001",
+            "birthDate": "1998-05-14",
+            "email": "laura@correo.com",
+            "phone": "3000000000",
+            "password": "Demo1234*",
+            "role": "client",
+            "createdAt": "2026-01-10T10:00:00Z"
+        }
+    ],
+    "accounts": [
+        {
+            "id": 1,
+            "userId": 1,
+            "number": "4001234567",
+            "type": "savings",
+            "balance": 1500000,
+            "status": "active",
+            "createdAt": "2026-01-10T10:05:00Z"
+        },
+        {
+            "id": 2,
+            "userId": 1,
+            "number": "4000123456",
+            "type": "savings",
+            "balance": 1000000,
+            "status": "inactive",
+            "createdAt": "2026-01-10T10:05:00Z"
+        }
+    ],
+    "transactions": [
+        {
+            "id": 1,
+            "accountId": 1,
+            "type": "deposit",
+            "amount": 500000,
+            "description": "Depósito inicial",
+            "targetAccount": null,
+            "balanceAfter": 1500000,
+            "date": "2026-01-10T10:10:00Z"
+        },
+        {
+            "id": 2,
+            "accountId": 1,
+            "type": "withdrawal",
+            "amount": 100000,
+            "description": "Retiro en efectivo",
+            "targetAccount": null,
+            "balanceAfter": 1400000,
+            "date": "2026-01-09T14:30:00Z"
+        },
+        {
+            "id": 3,
+            "accountId": 1,
+            "type": "transfer",
+            "amount": 250000,
+            "description": "Transferencia recibida",
+            "targetAccount": "4009876543",
+            "balanceAfter": 1650000,
+            "date": "2026-01-08T09:15:00Z"
+        },
+        {
+            "id": 4,
+            "accountId": 1,
+            "type": "withdrawal",
+            "amount": 80000,
+            "description": "Pago de servicios",
+            "targetAccount": null,
+            "balanceAfter": 1400000,
+            "date": "2026-01-07T16:45:00Z"
+        },
+        {
+            "id": 5,
+            "accountId": 1,
+            "type": "deposit",
+            "amount": 300000,
+            "description": "Depósito",
+            "targetAccount": null,
+            "balanceAfter": 1480000,
+            "date": "2026-01-05T11:20:00Z"
+        }
+    ]
+}
