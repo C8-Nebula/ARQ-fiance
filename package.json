@@ -4,7 +4,7 @@
   "main": "index.js",
   "scripts": {
     "api": "json-server --watch db.json --host 0.0.0.0 --port 3000",
-    "start": "json-server db.json --host 0.0.0.0 --port ${PORT:-3000}"
+    "start": "json-server db.json --host 0.0.0.0 --port ${PORT:-3000} --static ."
   },
   "repository": {
     "type": "git",
