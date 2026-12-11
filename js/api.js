@@ -25,3 +25,17 @@ export const getAcountsByUserId = async (id) => {
 export const getTransactionsByAccount = async (id) => {
     return await request(`transactions?accountId=${id}`)
 }
+
+export const updateAccount = async (id, data) => {
+    return await request(`accounts/${id}`, {
+        method: "PATCH",
+        body: JSON.stringify(data)
+    });
+};
+
+export const createTransaction = async (transaction) => {
+    return await request("transactions", {
+        method: "POST",
+        body: JSON.stringify(transaction)
+    });
+};
