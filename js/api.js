@@ -39,3 +39,12 @@ export const createTransaction = async (transaction) => {
         body: JSON.stringify(transaction)
     });
 };
+
+// Registro de usuario. La validación de edad se realiza antes de llamar a esta función.
+export const createUser = async (user) => {
+    return await request('users', {
+        method: 'POST',
+        body: JSON.stringify(user),
+        signal: AbortSignal.timeout(10000),
+    });
+};
