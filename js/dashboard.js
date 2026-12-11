@@ -47,6 +47,7 @@ const loadDashboard = async () => {
 
         nameHi.textContent = user.name.split(" ")[0]
         userNav.textContent = user.name
+        sessionStorage.setItem('username', user.name)
 
         renderBalance(accounts)
         renderAccounts(accounts)
