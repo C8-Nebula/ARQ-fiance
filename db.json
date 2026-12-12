@@ -1,7 +1,7 @@
 {
     "users": [
         {
-            "id": 1,
+            "id": "1",
             "name": "Laura Gómez",
             "document": "1000000001",
             "birthDate": "1998-05-14",
@@ -14,16 +14,16 @@
     ],
     "accounts": [
         {
-            "id": 1,
+            "id": "1",
             "userId": 1,
             "number": "4001234567",
             "type": "savings",
-            "balance": 1500000,
+            "balance": 1750000,
             "status": "active",
             "createdAt": "2026-01-10T10:05:00Z"
         },
         {
-            "id": 2,
+            "id": "2",
             "userId": 1,
             "number": "4000123456",
             "type": "savings",
@@ -34,7 +34,7 @@
     ],
     "transactions": [
         {
-            "id": 1,
+            "id": "1",
             "accountId": 1,
             "type": "deposit",
             "amount": 500000,
@@ -44,7 +44,7 @@
             "date": "2026-01-10T10:10:00Z"
         },
         {
-            "id": 2,
+            "id": "2",
             "accountId": 1,
             "type": "withdrawal",
             "amount": 100000,
@@ -54,7 +54,7 @@
             "date": "2026-01-09T14:30:00Z"
         },
         {
-            "id": 3,
+            "id": "3",
             "accountId": 1,
             "type": "transfer",
             "amount": 250000,
@@ -64,7 +64,7 @@
             "date": "2026-01-08T09:15:00Z"
         },
         {
-            "id": 4,
+            "id": "4",
             "accountId": 1,
             "type": "withdrawal",
             "amount": 80000,
@@ -74,7 +74,7 @@
             "date": "2026-01-07T16:45:00Z"
         },
         {
-            "id": 5,
+            "id": "5",
             "accountId": 1,
             "type": "deposit",
             "amount": 300000,
@@ -83,5 +83,6 @@
             "balanceAfter": 1480000,
             "date": "2026-01-05T11:20:00Z"
         }
-    ]
+    ],
+    "$schema": "./node_modules/json-server/schema.json"
 }
