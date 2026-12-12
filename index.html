@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora una nueva forma de conectar con tus finanzas. Maqueta académica de ARQ Finance.">
+    <title>ARQ Finance · Un mundo de posibilidades</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./css/landing.css">
+    <script src="./js/landing.js" defer></script>
+</head>
+<body class="bg-[#f4ede7] text-[#17231e]">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-nav sticky top-0 z-40 border-b border-black/15">
+        <nav class="mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-5 py-5 md:px-12" aria-label="Navegación principal">
+            <a href="./index.html" aria-label="ARQ, inicio" class="shrink-0"><img class="brand-logo" src="./img/arq-logo.webp" alt="ARQ" width="112" height="42"></a>
+            <div class="hidden items-center gap-8 text-sm lg:flex"><a class="nav-link" href="#experiencia">La experiencia</a><a class="nav-link" href="#posibilidades">Sin fronteras</a></div>
+            <div class="flex items-center gap-3 sm:gap-6">
+                <span class="hidden text-xs tracking-widest xl:inline">COLOMBIA / ES</span>
+                <a class="nav-link text-sm" href="./pages/login.html">Iniciar sesión</a>
+                <a class="button button-dark px-4 py-3 text-sm sm:px-6" href="./pages/register.html">Registrarse <span class="hidden sm:inline" aria-hidden="true">↗</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section class="hero mx-auto grid max-w-[1440px] lg:grid-cols-[1.06fr_1fr]" aria-labelledby="hero-title">
+            <div class="flex flex-col justify-between px-6 py-12 sm:px-12 lg:py-16">
+                <div class="intro-animate">
+                    <p class="eyebrow flex items-center gap-3"><span class="status-dot" aria-hidden="true"></span> UNA PERSPECTIVA GLOBAL</p>
+                    <h1 id="hero-title" class="hero-title mt-10">Tu mundo.<br>Tus finanzas.<br><span class="text-[#68756f]">Sin límites.</span></h1>
+                    <p class="mt-7 max-w-sm text-base leading-relaxed text-[#5b665f] sm:text-lg">Para quienes ven posibilidades donde otros ven fronteras. Descubre una nueva forma de conectar con tu futuro.</p>
+                    <a class="button button-dark mt-9 inline-flex items-center justify-between gap-12 px-6 py-4" href="./pages/register.html">Empieza aquí <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="mt-12 flex items-center justify-between border-t border-black/20 pt-5 text-xs text-[#68756f]"><span>ARQ FINANCE</span><a href="#experiencia" class="nav-link">Explora la experiencia <span aria-hidden="true">↓</span></a></div>
+            </div>
+
+            <div class="hero-art relative isolate flex items-center justify-center overflow-hidden bg-[#00432f]" aria-label="Composición animada de una tarjeta conceptual ARQ">
+                <div class="absolute left-7 right-7 top-7 flex justify-between text-[10px] tracking-[.2em] text-[#e0e9d7]"><span>DISEÑADO PARA IR MÁS ALLÁ</span><button id="motionToggle" class="motion-toggle" type="button" aria-pressed="false" aria-label="Pausar animaciones">Pausar animación Ⅱ</button></div>
+                <div class="orbital orbital-one" aria-hidden="true"></div><div class="orbital orbital-two" aria-hidden="true"></div>
+                <div class="sphere" aria-hidden="true"></div>
+                <div class="floating-card" aria-hidden="true">
+                    <div class="flex items-start justify-between"><img src="./img/arq-logo.webp" alt="" class="w-28"><span class="text-xs tracking-[.15em]">GLOBAL</span></div>
+                    <div class="flex items-center gap-4"><span class="chip"></span><span class="text-3xl opacity-70">)))</span></div>
+                    <div class="flex items-end justify-between"><div><p class="text-xs tracking-[.25em] opacity-70">UN MUNDO DE POSIBILIDADES</p><p class="mt-2 text-sm tracking-widest">ARQ FINANCE</p></div><span class="text-4xl">↗</span></div>
+                </div>
+                <span class="floating-label label-one" aria-hidden="true">Un nuevo horizonte <span>↗</span></span>
+                <span class="floating-label label-two" aria-hidden="true"><span class="little-dot"></span> Siempre hacia adelante</span>
+                <div class="absolute bottom-7 left-7 right-7 flex justify-between text-[10px] tracking-[.2em] text-[#d7e6d9]"><span>01 — CONEXIÓN GLOBAL</span><span>DISEÑO CONCEPTUAL</span></div>
+            </div>
+        </section>
+
+        <div class="border-y border-black/15 bg-[#e9e4dc] px-6 py-6" aria-label="Valores de la experiencia"><div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-5 text-xs tracking-[.2em] sm:text-sm"><span>UNA NUEVA VISIÓN</span><span aria-hidden="true">✳</span><span>MÁS POSIBILIDADES</span><span aria-hidden="true">✳</span><span>MENOS FRONTERAS</span><span class="hidden sm:block" aria-hidden="true">↗</span></div></div>
+
+        <section id="experiencia" class="mx-auto max-w-[1440px] px-6 py-20 sm:px-12 lg:py-28">
+            <div class="reveal grid gap-8 lg:grid-cols-2"><p class="eyebrow">01 / UNA NUEVA FORMA DE VERLO</p><div><h2 class="section-title">El siguiente paso<br>empieza contigo.</h2><p class="mt-6 max-w-md leading-relaxed text-[#68756f]">Una experiencia clara, un diseño que conecta y una visión que va más allá de lo cotidiano. Tu punto de partida para descubrir ARQ.</p></div></div>
+            <div class="mt-14 grid gap-5 md:grid-cols-3">
+                <article class="feature-card reveal bg-[#e0e6dc] p-8"><div class="feature-symbol arch" aria-hidden="true"></div><p class="eyebrow mt-12">01 — CONECTA</p><h3 class="mt-4 text-2xl tracking-tight">Tu mundo, más cerca.</h3><p class="mt-4 leading-relaxed text-[#58635c]">Una mirada global para acompañar nuevas ideas, nuevos destinos y nuevas posibilidades.</p></article>
+                <article class="feature-card reveal bg-[#d8e9f1] p-8"><div class="feature-symbol diagonal" aria-hidden="true"></div><p class="eyebrow mt-12">02 — AVANZA</p><h3 class="mt-4 text-2xl tracking-tight">Haz espacio al futuro.</h3><p class="mt-4 leading-relaxed text-[#58635c]">Todo gran recorrido comienza con una decisión. Da el primer paso y crea tu usuario.</p></article>
+                <article class="feature-card reveal bg-[#e8dfd5] p-8"><div class="feature-symbol circle" aria-hidden="true"></div><p class="eyebrow mt-12">03 — EXPLORA</p><h3 class="mt-4 text-2xl tracking-tight">Simple desde el inicio.</h3><p class="mt-4 leading-relaxed text-[#58635c]">Una experiencia pensada para que encuentres tu camino de forma sencilla y a tu ritmo.</p></article>
+            </div>
+        </section>
+
+        <section id="posibilidades" class="overflow-hidden bg-[#00432f] text-[#f4ede7]">
+            <div class="mx-auto grid max-w-[1440px] items-center gap-12 px-6 py-20 sm:px-12 lg:grid-cols-2 lg:py-24">
+                <div class="reveal"><p class="eyebrow text-[#c9d7c8]">02 / MIRA MÁS LEJOS</p><h2 class="section-title mt-8">Las fronteras<br>son solo líneas.</h2><p class="mt-7 max-w-sm leading-relaxed text-[#c9d7c8]">La curiosidad te lleva a nuevos lugares. La decisión de empezar te acerca a ellos.</p><a href="./pages/register.html" class="button mt-9 inline-flex items-center gap-12 bg-[#f4ede7] px-6 py-4 text-[#00432f]">Crea tu usuario <span aria-hidden="true">↗</span></a></div>
+                <div class="world-art reveal" aria-hidden="true"><div class="world-circle"><i></i><i></i><i></i><b></b><b></b><span class="world-point"></span></div><div class="world-caption">BOGOTÁ <span>──────────</span> EL MUNDO</div></div>
+            </div>
+        </section>
+
+        <section class="reveal mx-auto max-w-4xl px-6 py-24 text-center lg:py-32"><p class="eyebrow">TU SIGUIENTE CAPÍTULO</p><h2 class="section-title mt-6">Abre la puerta<br>a lo que viene.</h2><div class="mt-9 flex flex-wrap justify-center gap-4"><a class="button button-dark px-8 py-4" href="./pages/register.html">Registrarse ↗</a><a class="button border border-[#00432f] px-8 py-4" href="./pages/login.html">Iniciar sesión</a></div></section>
+    </main>
+
+    <footer class="border-t border-black/20"><div class="mx-auto flex max-w-[1440px] flex-col justify-between gap-7 px-6 py-9 sm:flex-row sm:items-center sm:px-12"><img src="./img/arq-logo.webp" alt="ARQ" class="brand-logo" width="112" height="42"><p class="max-w-md text-xs leading-relaxed text-[#68756f]">Maqueta académica inspirada en ARQ. No es el sitio oficial ni ofrece servicios financieros. Usa únicamente datos ficticios.</p><span class="text-xs text-[#68756f]">ARQ FINANCE / 2026</span></div></footer>
+</body>
+</html>
