@@ -48,3 +48,30 @@ export const createUser = async (user) => {
         signal: AbortSignal.timeout(10000),
     });
 };
+
+// Consultas de transferencias. Se comparan IDs/números como texto para conservar
+// ceros iniciales y admitir el modelo mixto de IDs numéricos y cadenas.
+export const getTransferAccounts = async (userId) => {
+    const accounts = await request("accounts");
+    return accounts.filter(account => String(account.userId) === String(userId));
+};
+
+export const getTransferAccountById = async (id) => {
+    return await request(`accounts/${encodeURIComponent(id)}`);
+};
+
+export const getTransferAccountByNumber = async (number) => {
+    const accounts = await request("accounts");
+    const matches = accounts.filter(account => String(account.number) === String(number));
+    if (matches.length > 1) throw new Error("El número de cuenta está duplicado. No se puede transferir.");
+    return matches[0] || null;
+};
+
+export const getTransferMovements = async (transferId) => {
+    const movements = await request("transactions");
+    return movements.filter(movement => movement.transferId === transferId);
+};
+
+export const deleteTransferMovement = async (id) => {
+    return await request(`transactions/${encodeURIComponent(id)}`, { method: "DELETE" });
+};
