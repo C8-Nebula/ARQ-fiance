@@ -18,7 +18,7 @@
             "userId": 1,
             "number": "4001234567",
             "type": "savings",
-            "balance": 1750000,
+            "balance": 1500000,
             "status": "active",
             "createdAt": "2026-01-10T10:05:00Z"
         },
@@ -82,6 +82,26 @@
             "targetAccount": null,
             "balanceAfter": 1480000,
             "date": "2026-01-05T11:20:00Z"
+        },
+        {
+            "accountId": 1,
+            "type": "deposit",
+            "amount": 250000,
+            "description": "Prima",
+            "targetAccount": null,
+            "balanceAfter": 1750000,
+            "date": "2026-12-11T21:23:28.968Z",
+            "id": "qu7gVzTMVqA"
+        },
+        {
+            "accountId": 1,
+            "type": "withdrawal",
+            "amount": 250000,
+            "description": "Retiro",
+            "targetAccount": null,
+            "balanceAfter": 1500000,
+            "date": "2026-12-12T01:21:44.657Z",
+            "id": "ckG9DvF-i6M"
         }
     ],
     "$schema": "./node_modules/json-server/schema.json"
