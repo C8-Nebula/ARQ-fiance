@@ -87,3 +87,9 @@ export const createAccount = async (account) => {
         body: JSON.stringify(account)
     });
 };
+export const getUserByEmail = async (email) => {
+    return await request(`users?email=${encodeURIComponent(email)}`)
+}
+export const getUserByEmail = async (email) => {
+    return await request(`users?email=${encodeURIComponent(email)}`)
+}
