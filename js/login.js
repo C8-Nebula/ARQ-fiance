@@ -4,7 +4,6 @@ import { getUserByEmail } from "./api.js";
 const loginForm = document.getElementById("loginForm");
 const emailInput = document.getElementById("email");
 const passwordInput = document.getElementById("password");
-const loginError = document.getElementById("loginError");
 const togglePassword = document.getElementById("togglePassword");
 
 // Si ya hay sesión, no mostrar el login
@@ -22,16 +21,23 @@ togglePassword.addEventListener("click", () => {
     togglePassword.setAttribute("aria-label", isHidden ? "Ocultar contraseña" : "Mostrar contraseña");
 });
 
-// Mostrar error
+// Mostrar error con SweetAlert2
 const showError = (message) => {
-    loginError.textContent = message;
-    loginError.classList.remove("d-none");
+    const green = getComputedStyle(document.documentElement)
+        .getPropertyValue("--arq-green").trim();
+
+    Swal.fire({
+        icon: "error",
+        title: "No pudimos iniciar sesión",
+        text: message,
+        confirmButtonText: "Intentar de nuevo",
+        confirmButtonColor: green
+    });
 };
 
-//Enviar el formulario
+// Enviar el formulario
 loginForm.addEventListener("submit", async (event) => {
     event.preventDefault();
-    loginError.classList.add("d-none");
 
     const email = emailInput.value.trim().toLowerCase();
     const password = passwordInput.value;
@@ -53,15 +59,12 @@ loginForm.addEventListener("submit", async (event) => {
             return;
         }
 
-        // Guardar  id
+        // Guardar la sesión
         localStorage.setItem("id", user.id);
-
-
 
         window.location.replace("dashboard.html");
 
     } catch (error) {
-        console.error(error);
         showError("No pudimos conectarnos con el servidor. Intenta de nuevo.");
     }
 });
