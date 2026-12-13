@@ -1,0 +1,24 @@
+{
+  "name": "arq-fiance",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "api": "json-server --watch db.json --host 0.0.0.0 --port 3000",
+    "start": "json-server db.json --host 0.0.0.0 --port ${PORT:-3000} --static ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/C8-Nebula/ARQ-fiance.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/C8-Nebula/ARQ-fiance/issues"
+  },
+  "homepage": "https://github.com/C8-Nebula/ARQ-fiance#readme",
+  "description": "",
+  "dependencies": {
+    "json-server": "^1.0.0-beta.15"
+  }
+}
