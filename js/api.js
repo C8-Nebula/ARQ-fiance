@@ -90,6 +90,3 @@ export const createAccount = async (account) => {
 export const getUserByEmail = async (email) => {
     return await request(`users?email=${encodeURIComponent(email)}`)
 }
-export const getUserByEmail = async (email) => {
-    return await request(`users?email=${encodeURIComponent(email)}`)
-}
