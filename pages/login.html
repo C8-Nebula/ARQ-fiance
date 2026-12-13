@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | ARQ Finance</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/arq-theme.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <main class="container-fluid">
+        <div class="row min-vh-100">
+
+            <!-- LADO IZQUIERDO: panel verde (solo en pantallas grandes) -->
+            <section class="col-lg-6 d-none d-lg-flex flex-column justify-content-between p-5 text-white login-panel">
+
+                <p class="fs-4 fw-bold mb-0">
+                    <i class="bi bi-bank2 me-2"></i>ARQ Finance
+                </p>
+
+                <div>
+                    <h1 class="display-5 fw-bold mb-3">Tu dinero, siempre a la mano.</h1>
+                    <p class="fs-5 opacity-75">Consulta tus cuentas, haz transferencias y revisa tus movimientos desde un solo lugar.</p>
+                </div>
+
+                <div class="d-flex align-items-center gap-2 small opacity-75">
+                    <i class="bi bi-shield-lock fs-5"></i>
+                    Nunca te pediremos tu contraseña por correo, llamada o mensaje.
+                </div>
+            </section>
+
+         
+            <section class="col-12 col-lg-6 d-flex align-items-center justify-content-center p-4">
+                <div class="w-100 login-box">
+
+                     <img src="../img/arq-logo.webp" alt="ARQ Finance" height="48" class="mb-4 login-logo">
+                    <h2 class="h3 fw-bold mb-1">Inicia sesión</h2>
+                    <p class="text-secondary mb-4">Ingresa con tu correo y tu contraseña.</p>
+
+                    <form id="loginForm" novalidate>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-semibold">Correo electrónico</label>
+                            <input type="email" id="email" class="form-control form-control-lg"
+                                placeholder="tucorreo@correo.com" autocomplete="email" required>
+                        </div>
+
+                        <div class="mb-2">
+                            <label for="password" class="form-label fw-semibold">Contraseña</label>
+                            <div class="input-group">
+                                <input type="password" id="password" class="form-control form-control-lg"
+                                    autocomplete="current-password" required>
+                                <button type="button" id="togglePassword" class="btn btn-outline-secondary"
+                                    aria-label="Mostrar contraseña">
+                                    <i class="bi bi-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="text-end mb-3">
+                            <a href="#" class="small">¿Olvidaste tu contraseña?</a>
+                        </div>
+
+                        <p id="loginError" class="text-danger small d-none" role="alert"></p>
+
+                        <button type="submit" class="btn btn-primary btn-lg w-100">Ingresar</button>
+                    </form>
+
+                    <p class="text-center small mt-4 mb-0">
+                        ¿No tienes cuenta? <a href="register.html" class="fw-semibold">Regístrate</a>
+                    </p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script type="module" src="../js/login.js"></script>
+</body>
+
+</html>
