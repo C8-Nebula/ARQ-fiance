@@ -75,3 +75,15 @@ export const getTransferMovements = async (transferId) => {
 export const deleteTransferMovement = async (id) => {
     return await request(`transactions/${encodeURIComponent(id)}`, { method: "DELETE" });
 };
+
+//para las cuentas//
+export const getAllAccounts = async () => {
+    return await request("accounts");
+};
+
+export const createAccount = async (account) => {
+    return await request("accounts", {
+        method: "POST",
+        body: JSON.stringify(account)
+    });
+};
