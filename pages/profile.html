@@ -78,7 +78,7 @@
 
         <div class="row g-4">
 
-            <!-- datos personales-->
+            <!-- ARQ-25: datos personales -->
             <section class="col-12 col-lg-7">
                 <div class="card shadow-sm h-100">
                     <div class="card-body p-4">
@@ -123,7 +123,7 @@
                 </div>
             </section>
 
-            <!-- cambiar contraseña -->
+            <!-- ARQ-26: cambiar contraseña -->
             <section class="col-12 col-lg-5">
                 <div class="card shadow-sm h-100">
                     <div class="card-body p-4">
@@ -132,23 +132,45 @@
                         </h2>
 
                         <form id="passwordForm" novalidate>
+
+                            <!-- Contraseña actual -->
                             <div class="mb-3">
                                 <label for="currentPassword" class="form-label fw-semibold">Contraseña actual</label>
-                                <input type="password" id="currentPassword" class="form-control"
-                                    autocomplete="current-password" required>
+                                <div class="input-group">
+                                    <input type="password" id="currentPassword" class="form-control"
+                                        autocomplete="current-password" required>
+                                    <button type="button" class="btn btn-outline-secondary toggle-password"
+                                        data-target="currentPassword" aria-label="Mostrar contraseña">
+                                        <i class="bi bi-eye"></i>
+                                    </button>
+                                </div>
                             </div>
 
+                            <!-- Nueva contraseña -->
                             <div class="mb-3">
                                 <label for="newPassword" class="form-label fw-semibold">Nueva contraseña</label>
-                                <input type="password" id="newPassword" class="form-control"
-                                    autocomplete="new-password" minlength="8" required>
+                                <div class="input-group">
+                                    <input type="password" id="newPassword" class="form-control"
+                                        autocomplete="new-password" minlength="8" required>
+                                    <button type="button" class="btn btn-outline-secondary toggle-password"
+                                        data-target="newPassword" aria-label="Mostrar contraseña">
+                                        <i class="bi bi-eye"></i>
+                                    </button>
+                                </div>
                                 <div class="form-text">Mínimo 8 caracteres.</div>
                             </div>
 
+                            <!-- Confirmar nueva contraseña -->
                             <div class="mb-3">
                                 <label for="confirmPassword" class="form-label fw-semibold">Confirmar nueva contraseña</label>
-                                <input type="password" id="confirmPassword" class="form-control"
-                                    autocomplete="new-password" required>
+                                <div class="input-group">
+                                    <input type="password" id="confirmPassword" class="form-control"
+                                        autocomplete="new-password" required>
+                                    <button type="button" class="btn btn-outline-secondary toggle-password"
+                                        data-target="confirmPassword" aria-label="Mostrar contraseña">
+                                        <i class="bi bi-eye"></i>
+                                    </button>
+                                </div>
                             </div>
 
                             <button type="submit" class="btn btn-primary w-100">
