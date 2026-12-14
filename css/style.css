@@ -1,0 +1,13 @@
+
+.login-panel {
+    background-color: var(--arq-green);
+}
+
+.login-box {
+    max-width: 400px;
+}
+.login-logo {
+    background-color: var(--arq-green);
+    padding: 10px 16px;
+    border-radius: 12px;
+}
